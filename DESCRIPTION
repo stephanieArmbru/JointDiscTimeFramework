@@ -1,0 +1,16 @@
+Package: JointDiscTimeFramework
+Type: Package
+Title: Bivariate Discrete Time Process Framework
+Version: 0.0.0.9000
+Authors@R: 
+    person("Stephanie", "Armbruster", email = "sarmbruster@g.harvard.edu", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0003-1475-8667"))
+Description: Implements the Bivariate Discrete Time Process Framework to jointly model 
+    the probability of a terminal event and a Gaussian longitudinal marker trajectory 
+    as a bivariate process over discrete time.
+License: `use_mit_license()`
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: Rcpp (>= 1.0.10), MASS, mvtnorm, rlist, statmod, bridgesampling
+LinkingTo: Rcpp, RcppArmadillo

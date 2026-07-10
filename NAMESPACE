@@ -1,0 +1,3 @@
+useDynLib(JointDiscTimeFramework, .registration=TRUE)
+importFrom(Rcpp, evalCpp)
+exportPattern("^[[:alpha:]]+")
